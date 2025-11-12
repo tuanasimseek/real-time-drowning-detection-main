@@ -1,0 +1,14 @@
+names:
+- drowning
+- struggling
+- swimming
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: drowning-detection-t3ymy
+  url: https://universe.roboflow.com/sema-bntez/drowning-detection-t3ymy/dataset/2
+  version: 2
+  workspace: sema-bntez
+test: ../test/images
+train: Drowning-Detection-2/train/images
+val: Drowning-Detection-2/valid/images
